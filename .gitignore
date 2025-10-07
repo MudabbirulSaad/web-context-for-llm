@@ -3,7 +3,7 @@ node_modules/
 package-lock.json
 
 # Output files
-output/
+/output/
 scraped-data-*.json
 scraped-data-*.md
 index.json
